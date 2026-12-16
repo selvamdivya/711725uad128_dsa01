@@ -3,22 +3,26 @@
   "content_id": "dsa-six-patterns",
   "content_version": "1.0.0",
   "course_commit": "9ffbbd0d905c1f84886d9190764e0ebee9c31695",
-  "generated_at": "2026-12-16T05:34:29Z",
+  "generated_at": "2026-12-16T05:40:51Z",
   "installation_id": "d3a11778-8d4a-4c5f-b54f-c78806e8139b",
   "integrity_flags": [],
-  "log_head_hash": "4aa68daa63d9aa86e5bb59461bdfcb9fe8d8002dc01e49c6025c40e2bcbca710",
-  "log_head_seq": 7,
-  "previous_commit": "8dec8aca04693f97d3baed528aec1aba7dff040e",
-  "previous_snapshot_hash": "55e637f49f5f74ce9a610eb866ecbe74e7a05dea674de5d9f8822ef76a0d39fc",
+  "log_head_hash": "9d49d09b1fd704253f88d6375621b9cd2e96badadfc4b4a9dceea36252268a07",
+  "log_head_seq": 9,
+  "previous_commit": "78d3b77095a0226f9537cbef02c775ef19219121",
+  "previous_snapshot_hash": "a1beae048a5bf8de268d69aa1315a61c65ccfcb478aef07d3e78214082d54148",
   "sealed_count": 0,
   "sealed_head_sha256": null,
-  "snapshot_id": "8c0305ea-98e1-4a99-bc95-0782adbc571f",
+  "snapshot_id": "6e36edf3-957e-4980-a3f6-45b056c66dac",
   "snapshot_schema_version": "1.0",
   "summary": {
     "achievements": [
       {
         "earned_at": "2026-12-16T04:31:28Z",
         "id": "first_steps"
+      },
+      {
+        "earned_at": "2026-12-16T05:35:26Z",
+        "id": "first_mastery"
       }
     ],
     "modules": [
@@ -44,7 +48,7 @@
           },
           {
             "activity_id": "m1-contains-duplicate",
-            "attempts": 1,
+            "attempts": 2,
             "best_score": {
               "max": 3,
               "score": 3
@@ -89,9 +93,12 @@
           },
           {
             "activity_id": "m1-order-two-sum",
-            "attempts": 0,
-            "best_score": null,
-            "passed": false
+            "attempts": 1,
+            "best_score": {
+              "max": 1,
+              "score": 1
+            },
+            "passed": true
           },
           {
             "activity_id": "m1-predict-steps",
@@ -115,7 +122,7 @@
             "passed": false
           }
         ],
-        "activities_passed": 6,
+        "activities_passed": 7,
         "activities_total": 12,
         "best_assessment": null,
         "module_id": "m1-big-o-hashing"
@@ -569,7 +576,7 @@
         "module_id": "m6-revision-lab"
       }
     ],
-    "xp_total": 48
+    "xp_total": 56
   },
   "work_files": [
     "work/m1-big-o-hashing/m1-contains-duplicate.py",
